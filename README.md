@@ -2,11 +2,11 @@
 
 <h1 align="center">Բարև 👋, Ես Արսենն եմ</h1>
 <p align="center">
-  <img src="https://img.shields.io/github/followers/ArsenGabrielyan?label=Followers&style=for-the-badge&logo=github" alt="Github Followers"/>
-  <img alt="GitHub Stars" src="https://img.shields.io/github/stars/ArsenGabrielyan?color=yellow&label=Stars&logo=github&style=for-the-badge">
+  <img src="https://img.shields.io/github/followers/Arsen-2005?label=Followers&style=for-the-badge&logo=github" alt="Github Followers"/>
+  <img alt="GitHub Stars" src="https://img.shields.io/github/stars/Arsen-2005?color=yellow&label=Stars&logo=github&style=for-the-badge">
   <a href="https://www.youtube.com/channel/UC406AOvJFhKXEZjPlwfEqhw" target="_blank"><img alt="YouTube Channel" src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white"></a>
   <a href="https://arsen-2005.vercel.app/" target="_blank"><img src="https://img.shields.io/website?down_color=ff0000&down_message=Offline&label=Website&style=for-the-badge&up_color=22b455&up_message=Online&url=https%3A%2F%2Farsen-2005.vercel.app%2F" alt="websiteStatus"/></a>
-  <img src="https://komarev.com/ghpvc/?username=arsengabrielyan&label=Views&color=orange&style=for-the-badge" alt="arsengabrielyan" />
+  <img src="https://komarev.com/ghpvc/?username=arsen-2005&label=Views&color=orange&style=for-the-badge" alt="arsen-2005" />
 </p>
 <h3 align="center">Սկսնակ Ծրագրավորող</h3>
 <img align="right" src="https://raw.githubusercontent.com/TheDudeThatCode/TheDudeThatCode/master/Assets/Developer.gif" alt="dev" />
@@ -48,55 +48,55 @@
 2. 🚀 Published release [Calm Mood Desktop v0.2.1](https://github.com/Calm-Mood/calm-mood-desktop/releases/tag/v0.2.1) in [Calm-Mood/calm-mood-desktop](https://github.com/Calm-Mood/calm-mood-desktop)
 3. 🚀 Published release [Calm Mood Desktop v0.2.0](https://github.com/Calm-Mood/calm-mood-desktop/releases/tag/v0.2.0) in [Calm-Mood/calm-mood-desktop](https://github.com/Calm-Mood/calm-mood-desktop)
 4. 🚀 Published release [Calm Mood Desktop v0.1.0](https://github.com/Calm-Mood/calm-mood-desktop/releases/tag/v0.1.0) in [Calm-Mood/calm-mood-desktop](https://github.com/Calm-Mood/calm-mood-desktop)
-5. 🎉 Merged PR [#7](https://github.com/ArsenGabrielyan/webDevPractics/pull/7) in [ArsenGabrielyan/webDevPractics](https://github.com/ArsenGabrielyan/webDevPractics)
+5. 🎉 Merged PR [#7](https://github.com/Arsen-2005/webDevPractics/pull/7) in [Arsen-2005/webDevPractics](https://github.com/Arsen-2005/webDevPractics)
 <!--END_SECTION:activity-->
   
 ---
 
 ### :blue_book: Իմ պրոյեկտները
 
-- [ArsenKids](https://github.com/ArsenGabrielyan/ArsenKids) - 🎓 Ինքնուրույն կրթական նախագիծ՝ հագեցած հետաքրքիր խաղերով, որոնք նոր սերնդի երեխաների համար ուսումնառությունը դարձնում են զվարճալի։
+- [ArsenKids](https://github.com/Arsen-2005/ArsenKids) - 🎓 Ինքնուրույն կրթական նախագիծ՝ հագեցած հետաքրքիր խաղերով, որոնք նոր սերնդի երեխաների համար ուսումնառությունը դարձնում են զվարճալի։
 - [Հանգիստ Տրամադրություն](https://github.com/Calm-Mood/calm-mood) - 🌿 Մեդիտացիայի ինքնուրույն հավելված, որն օգնում է հանգստացնել մարդու նյարդային համակարգը սթրեսի, լարվածության կամ դեպրեսիայի դեպքում։
 - [Calm Mood Desktop](https://github.com/Calm-Mood/calm-mood-desktop) - 🌿 «Հանգիստ Տրամադրություն» հավելվածի համակարգչային կիրառական օֆլայն տարբերակ
 - [CV-ագիր](https://github.com/CV-agir/cv-agir-community) - 📄 Ինտերակտիվ ռեզյումեների գեներատոր, որի միջոցով ստեղծված յուրաքանչյուր ռեզյումե պարունակում է QR կոդ
-- [Հարց](https://github.com/ArsenGabrielyan/harts-quiz) - ⚡ Խաղայնացված ուսուցման առցանց հարթակ՝ օգտատերերի կողմից ստեղծված բազմազան վիկտորինաներով։ Ներկայումս այն գտնվում է բետա տարբերակում։
-- [Գիտաֆիզիկա](https://github.com/ArsenGabrielyan/scientific-crafts) - 🧪 Ինքնուրույն գիտական ​​նախագիծ՝ հագեցած հետաքրքիր փորձարկումներով և ձևանմուշներով, որոնք ֆիզիկան, քիմիան, ԳՏՃՄ-ն ու գիտությունն ավելի գրավիչ են դարձնում։
+- [Հարց](https://github.com/Arsen-2005/harts-quiz) - ⚡ Խաղայնացված ուսուցման առցանց հարթակ՝ օգտատերերի կողմից ստեղծված բազմազան վիկտորինաներով։ Ներկայումս այն գտնվում է բետա տարբերակում։
+- [Գիտաֆիզիկա](https://github.com/Arsen-2005/scientific-crafts) - 🧪 Ինքնուրույն գիտական ​​նախագիծ՝ հագեցած հետաքրքիր փորձարկումներով և ձևանմուշներով, որոնք ֆիզիկան, քիմիան, ԳՏՃՄ-ն ու գիտությունն ավելի գրավիչ են դարձնում։
 
 ---
   
 ### :trophy: Իմ առաջընթացները
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://trophygh.kolioaris.xyz/?username=ArsenGabrielyan&margin-w=5&margin-h=5&theme=nord" />
-  <source media="(prefers-color-scheme: light)" srcset="https://trophygh.kolioaris.xyz/?username=ArsenGabrielyan&margin-w=5&margin-h=5&theme=flat" />
-  <img alt="Achievements-Trophy" src="https://trophygh.kolioaris.xyz/?username=ArsenGabrielyan&margin-w=5&margin-h=5&theme=flat" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://trophygh.kolioaris.xyz/?username=Arsen-2005&margin-w=5&margin-h=5&theme=nord" />
+  <source media="(prefers-color-scheme: light)" srcset="https://trophygh.kolioaris.xyz/?username=Arsen-2005&margin-w=5&margin-h=5&theme=flat" />
+  <img alt="Achievements-Trophy" src="https://trophygh.kolioaris.xyz/?username=Arsen-2005&margin-w=5&margin-h=5&theme=flat" />
 </picture>
 
 ---
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArsenGabrielyan/ArsenGabrielyan/stats-output/stats.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArsenGabrielyan/ArsenGabrielyan/stats-output/stats-light.svg" />
-  <img alt="ArsenGabrielyan's Github Stats" src="https://raw.githubusercontent.com/ArsenGabrielyan/ArsenGabrielyan/stats-output/stats-light.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arsen-2005/Arsen-2005/stats-output/stats.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Arsen-2005/Arsen-2005/stats-output/stats-light.svg" />
+  <img alt="Arsen-2005's Github Stats" src="https://raw.githubusercontent.com/Arsen-2005/Arsen-2005/stats-output/stats-light.svg" />
 </picture>
 
 <details>
   <summary><h3>:zap: Այլ Վիճակագրություն</h3></summary>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://nirzak-streak-stats.vercel.app/?user=ArsenGabrielyan&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://nirzak-streak-stats.vercel.app/?user=ArsenGabrielyan" />
-    <img alt="Current Streak" src="https://nirzak-streak-stats.vercel.app/?user=ArsenGabrielyan"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://nirzak-streak-stats.vercel.app/?user=Arsen-2005&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://nirzak-streak-stats.vercel.app/?user=Arsen-2005" />
+    <img alt="Current Streak" src="https://nirzak-streak-stats.vercel.app/?user=Arsen-2005"/>
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-contributor-stats.vercel.app/api?username=ArsenGabrielyan&limit=5&theme=dark&combine_all_yearly_contributions=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-contributor-stats.vercel.app/api?username=ArsenGabrielyan&limit=5&combine_all_yearly_contributions=true" />
-    <img alt="Github Contributor Stats" src="https://github-contributor-stats.vercel.app/api?username=ArsenGabrielyan&limit=5&combine_all_yearly_contributions=true" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-contributor-stats.vercel.app/api?username=Arsen-2005&limit=5&theme=dark&combine_all_yearly_contributions=true" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-contributor-stats.vercel.app/api?username=Arsen-2005&limit=5&combine_all_yearly_contributions=true" />
+    <img alt="Github Contributor Stats" src="https://github-contributor-stats.vercel.app/api?username=Arsen-2005&limit=5&combine_all_yearly_contributions=true" />
   </picture>
 </details>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ArsenGabrielyan/ArsenGabrielyan/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ArsenGabrielyan/ArsenGabrielyan/output/github-contribution-grid-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/ArsenGabrielyan/ArsenGabrielyan/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arsen-2005/Arsen-2005/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Arsen-2005/Arsen-2005/output/github-contribution-grid-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/Arsen-2005/Arsen-2005/output/github-contribution-grid-snake.svg" />
 </picture>
 

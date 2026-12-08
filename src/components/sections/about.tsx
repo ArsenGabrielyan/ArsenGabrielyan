@@ -11,7 +11,7 @@ export default function AboutSection(){
                <p>{t("text")}</p>
                <p>{t("languages")}</p>
                <Button asChild>
-                    <Link href="https://github.com/ArsenGabrielyan">{t("learn-more")}</Link>
+                    <Link href="https://github.com/Arsen-2005">{t("learn-more")}</Link>
                </Button>
           </SiteSection>
      )

@@ -8,7 +8,7 @@ export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs))
 }
 
-export const CDN_BASE_URL = `https://arsengabrielyan.github.io/ArsenGabrielyan`;
+export const CDN_BASE_URL = `https://arsen-2005.github.io/Arsen-2005`;
 
 export function formatAlbumName(album: string){
   return album.split("-").map(val=>val[0].toUpperCase() + val.slice(1)).join(" ");

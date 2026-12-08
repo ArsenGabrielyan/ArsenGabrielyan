@@ -4,7 +4,7 @@ import createNextIntlPlugin from 'next-intl/plugin';
 const nextConfig: NextConfig = {
   images: {
     remotePatterns: [
-      {hostname: "arsengabrielyan.github.io"}
+      {hostname: "arsen-2005.github.io"}
     ]
   }
 };

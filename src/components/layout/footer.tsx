@@ -13,7 +13,7 @@ export default function SiteFooter(){
                <p className="text-center md:text-left text-base">&copy; {year} | {t("all-rights-reserved")}</p>
                <ButtonGroup>
                     <Button variant="ghost" className="text-primary hover:text-foreground" size="icon" asChild>
-                         <Link href="https://github.com/ArsenGabrielyan">
+                         <Link href="https://github.com/Arsen-2005">
                               <SiGithub className="size-5"/>
                          </Link>
                     </Button>
