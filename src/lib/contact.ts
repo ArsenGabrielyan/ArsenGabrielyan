@@ -1,4 +1,3 @@
-"use server"
 import { ContactType } from "@/components/sections/contact";
 import { getServerTranslation } from "@/i18n/server";
 import { ZodSafeParseResult } from "zod";

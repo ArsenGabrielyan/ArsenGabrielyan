@@ -10,7 +10,9 @@ const nextConfig: NextConfig = {
   experimental: {
     agentFeedback: false,
     agentUpgrade: false
-  }
+  },
+  output: "export",
+  trailingSlash: true
 };
  
 export default nextConfig;

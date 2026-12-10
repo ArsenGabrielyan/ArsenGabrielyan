@@ -12,14 +12,19 @@ import { SiInstagram } from "react-icons/si";
 import Lightbox from "../lightbox";
 import PhotosList from "../lists/photos";
 import { Trans, useTranslation } from "react-i18next";
+import { useSearchParams } from "next/navigation";
+
+const PHOTOS_PER_PAGE = 25;
 
 interface GallerySectionProps{
      photoPaths: string[],
      albums: string[],
-     pageSize: number,
-     pageNum: number
 }
-export default function GallerySection({photoPaths, albums, pageSize, pageNum}: GallerySectionProps){
+export default function GallerySection({photoPaths, albums}: GallerySectionProps){
+     const searchParams = useSearchParams();
+     const pageNum = Math.max(1, parseInt(searchParams.get("page") ?? "1") || 1);
+     const pageSize = Math.max(1, parseInt(searchParams.get("pageSize") ?? "25") || PHOTOS_PER_PAGE);
+
      const isTablet = useIsMobile("tablet");
      const [isOpen, setIsOpen] = useState(false);
      const [isOpenAlbum, setIsOpenAlbum] = useState(false);

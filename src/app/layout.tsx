@@ -3,7 +3,7 @@ import localFont from "next/font/local";
 import "./globals.css";
 import { Toaster } from "@/components/ui/sonner";
 import { ThemeProvider } from "next-themes";
-import { absoluteURL, createMetaAlternates } from "@/lib/utils";
+import { absoluteURL } from "@/lib/utils";
 import { getServerTranslation } from "@/i18n/server";
 import { LangCodeType } from "@/i18n/types";
 import I18nProvider from "@/i18n/provider";
@@ -44,7 +44,9 @@ export async function generateMetadata({params}: RootLayoutProps): Promise<Metad
       name: t("title"),
       url: "https://github.com/Arsen-2005"
     },
-    alternates: createMetaAlternates(locale as LangCodeType),
+    alternates: {
+      canonical: absoluteURL("/")
+    },
     icons: {
       apple: "/app-icon.png",
       icon: [

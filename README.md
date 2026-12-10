@@ -5,7 +5,7 @@
   <img src="https://img.shields.io/github/followers/Arsen-2005?label=Followers&style=for-the-badge&logo=github" alt="Github Followers"/>
   <img alt="GitHub Stars" src="https://img.shields.io/github/stars/Arsen-2005?color=yellow&label=Stars&logo=github&style=for-the-badge">
   <a href="https://www.youtube.com/channel/UC406AOvJFhKXEZjPlwfEqhw" target="_blank"><img alt="YouTube Channel" src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white"></a>
-  <a href="https://arsen-2005.vercel.app/" target="_blank"><img src="https://img.shields.io/website?down_color=ff0000&down_message=Offline&label=Website&style=for-the-badge&up_color=22b455&up_message=Online&url=https%3A%2F%2Farsen-2005.vercel.app%2F" alt="websiteStatus"/></a>
+  <a href="https://arsen-2005.github.io/" target="_blank"><img src="https://img.shields.io/website?down_color=ff0000&down_message=Offline&label=Website&style=for-the-badge&up_color=22b455&up_message=Online&url=https%3A%2F%2Farsen-2005.vercel.app%2F" alt="websiteStatus"/></a>
   <img src="https://komarev.com/ghpvc/?username=arsen-2005&label=Views&color=orange&style=for-the-badge" alt="arsen-2005" />
 </p>
 <h3 align="center">Սկսնակ Ծրագրավորող</h3>
@@ -13,7 +13,7 @@
 
 - 🔭 Ես այժմ աշխատում եմ **ծրագրավորման վրա**
 - 🌱 Ես այս պահին կատարում եմ **մի քանի հանձնարարություններ** և պատրաստում **մի քանի պրոյեկտներ**
-- 📫 Ինչպես հասնել ինձ՝ **[Այցելեք իմ վեբ կայքը](https://arsen-2005.vercel.app/)**
+- 📫 Ինչպես հասնել ինձ՝ **[Այցելեք իմ վեբ կայքը](https://arsen-2005.github.io/)**
 - 🥅 Իմ նպատակն է **դառնալ Full Stack ծրագրավորող**
 - ⚡ Ես սիրում եմ զբաղվել **լուսանկարչությամբ և այլ հոբբիներ**
 - 👨‍💻 Բոլոր պրոյեկտները կարող եք ուսումնասիրել **[այստեղ](#blue_book-իմ-պրոյեկտները)**
