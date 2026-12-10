@@ -1,16 +1,15 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
-import "../globals.css";
+import "./globals.css";
 import { Toaster } from "@/components/ui/sonner";
 import { ThemeProvider } from "next-themes";
 import { absoluteURL, createMetaAlternates } from "@/lib/utils";
-import { hasLocale, NextIntlClientProvider } from "next-intl";
-import { routing } from "@/i18n/routing";
-import { notFound } from "next/navigation";
-import { getTranslations } from "next-intl/server";
+import { getServerTranslation } from "@/i18n/server";
+import { LangCodeType } from "@/i18n/types";
+import I18nProvider from "@/i18n/provider";
 
 const Kamar = localFont({
-  src: "../fonts/kamar.ttf",
+  src: "./fonts/kamar.ttf",
   fallback: ["Noto Sans Armenian", "sans-serif"],
   display: "swap",
   preload: true,
@@ -18,7 +17,7 @@ const Kamar = localFont({
 })
 
 const Montserrat = localFont({
-  src: "../fonts/montserrat.otf",
+  src: "./fonts/montserrat.otf",
   fallback: ["BlinkMacSystemFont", 'Segoe UI', "Roboto", 'Helvetica Neue', "Arial", 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji', "sans-serif"],
   display: "swap",
   preload: true,
@@ -33,8 +32,7 @@ export interface RootLayoutProps{
 // Todo: Add OpenGraph, and Twitter images
 export async function generateMetadata({params}: RootLayoutProps): Promise<Metadata> {
   const {locale} = await params;
-  if (!hasLocale(routing.locales, locale)) return notFound();
-  const t = await getTranslations("index")
+  const {t} = await getServerTranslation(undefined,undefined,locale as LangCodeType)
   return {
     metadataBase: new URL(absoluteURL()),
     title: {
@@ -46,7 +44,7 @@ export async function generateMetadata({params}: RootLayoutProps): Promise<Metad
       name: t("title"),
       url: "https://github.com/Arsen-2005"
     },
-    alternates: createMetaAlternates(locale),
+    alternates: createMetaAlternates(locale as LangCodeType),
     icons: {
       apple: "/app-icon.png",
       icon: [
@@ -74,7 +72,7 @@ export default function RootLayout({
       <body
         className={`${Kamar.variable} ${Montserrat.variable} antialiased`}
       >
-        <NextIntlClientProvider>
+        <I18nProvider>
           <ThemeProvider
             attribute="class"
             defaultTheme="system"
@@ -88,7 +86,7 @@ export default function RootLayout({
               duration={2500}
             />
           </ThemeProvider>
-        </NextIntlClientProvider>
+        </I18nProvider>
       </body>
     </html>
   );

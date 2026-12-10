@@ -1,11 +1,13 @@
 "use client"
 import SiteSection from "@/components/site-section";
 import { Button } from "@/components/ui/button";
-import { useTranslations } from "next-intl";
-import { Link } from "@/i18n/navigation";
+import Link from "next/link";
+import { useTranslation } from "react-i18next";
 
 export default function AboutSection(){
-     const t = useTranslations("about")
+     const {t} = useTranslation("website",{
+          keyPrefix: "about"
+     })
      return (
           <SiteSection sectionTitle={t("title")} id="about">
                <p>{t("text")}</p>

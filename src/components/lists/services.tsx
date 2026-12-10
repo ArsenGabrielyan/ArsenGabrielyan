@@ -3,10 +3,12 @@ import { SERVICES } from "@/lib/constants";
 import ServiceItem from "../items/service";
 import { Empty, EmptyDescription, EmptyHeader, EmptyMedia, EmptyTitle } from "../ui/empty";
 import { Pencil } from "lucide-react";
-import { useTranslations } from "next-intl";
+import { useTranslation } from "react-i18next";
 
 export default function ServicesList(){
-     const t = useTranslations("services.empty")
+     const {t} = useTranslation("website",{
+          keyPrefix: "services.empty"
+     })
      return SERVICES.length===0 ? (
           <Empty>
                <EmptyHeader>

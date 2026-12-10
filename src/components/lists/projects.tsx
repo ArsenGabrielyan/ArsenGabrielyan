@@ -4,14 +4,16 @@ import { Empty, EmptyDescription, EmptyHeader, EmptyMedia, EmptyTitle } from "..
 import { GalleryThumbnails } from "lucide-react";
 import PortfolioItem from "../items/portfolio";
 import { useIsMobile } from "@/hooks/use-mobile";
-import { useTranslations } from "next-intl";
+import { useTranslation } from "react-i18next";
 
 interface ProjectsListProps{
      data: IPortfolioItem[]
 }
 export default function ProjectsList({data}: ProjectsListProps){
      const isMobile = useIsMobile("tablet")
-     const t = useTranslations("portfolio.empty")
+     const {t} = useTranslation("website",{
+          keyPrefix: "portfolio.empty"
+     })
      return data.length===0 ? (
           <Empty>
                <EmptyHeader>

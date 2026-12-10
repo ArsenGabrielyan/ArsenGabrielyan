@@ -13,8 +13,8 @@ import { Textarea } from "../ui/textarea";
 import { MailIcon, Send, UserIcon } from "lucide-react";
 import { Spinner } from "../ui/spinner";
 import { Input } from "../ui/input";
-import { TFunction } from "@/i18n/types";
-import { useTranslations } from "next-intl";
+import { useTranslation } from "react-i18next";
+import { TFunction } from "i18next";
 
 const getContactSchema = (t: TFunction<"contact">) => z.object({
      name: z.string().min(2,t("validation.name.too-short")).max(100,t("validation.name.too-long")).trim(),
@@ -29,7 +29,7 @@ export type ContactType = z.infer<
 
 export default function ContactSection(){
      const [isPending, startTransition] = useTransition();
-     const t = useTranslations("contact")
+     const {t} = useTranslation("contact")
      const form = useForm<ContactType>({
           resolver: zodResolver(getContactSchema(t)),
           defaultValues: {

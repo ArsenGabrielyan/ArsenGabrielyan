@@ -1,13 +1,13 @@
 "use client"
 import { cn } from "@/lib/utils";
-import { Link } from "@/i18n/navigation"
+import Link from "next/link";
 import { useState, useEffect } from "react";
 import { Button } from "../ui/button";
 import { Menu, X } from "lucide-react";
 import { useIsMobile } from "@/hooks/use-mobile";
 import ThemeSwitcher from "../theme-changer";
 import LanguageSwitcher from "../lang-switcher";
-import { useTranslations } from "next-intl";
+import { useTranslation } from "react-i18next";
 import { LINKS } from "@/lib/constants";
 import HeaderLink from "../items/header-link";
 
@@ -15,7 +15,7 @@ export default function SiteHeader(){
      const isMobile = useIsMobile();
      const [isOpen, setIsOpen] = useState(false);
      const [isSticky, setIsSticky] = useState(false);
-     const t = useTranslations("index")
+     const {t} = useTranslation()
      useEffect(()=>{
           function handleScroll() {
                setIsSticky(window.scrollY > 20)

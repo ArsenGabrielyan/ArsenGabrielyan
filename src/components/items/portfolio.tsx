@@ -1,6 +1,6 @@
 import { Item, ItemActions, ItemContent, ItemDescription, ItemHeader, ItemMedia, ItemTitle } from "@/components/ui/item"
 import { IPortfolioItem } from "@/lib/types"
-import { Link } from "@/i18n/navigation"
+import Link from "next/link";
 import Image from "next/image"
 import { ButtonGroup, ButtonGroupSeparator } from "@/components/ui/button-group"
 import { Button } from "@/components/ui/button"
@@ -8,7 +8,8 @@ import { SiGithub } from "react-icons/si"
 import { ExternalLink } from "lucide-react"
 import { useMemo } from "react"
 import { cn } from "@/lib/utils"
-import { useLocale, useTranslations } from "next-intl"
+import { useLocale } from "@/i18n/locale";
+import { useTranslation } from "react-i18next";
 
 interface PortfolioItemProps{
      data: IPortfolioItem,
@@ -17,8 +18,10 @@ interface PortfolioItemProps{
 }
 export default function PortfolioItem({data, isMobile, className}: PortfolioItemProps){
      const textAlign = useMemo(()=>isMobile ? "text-center" : "text-left",[isMobile])
-     const locale = useLocale()
-     const btnTxt = useTranslations("portfolio.buttons")
+     const {locale} = useLocale()
+     const {t: btnTxt} = useTranslation("website",{
+          keyPrefix: "portfolio.buttons"
+     })
      return (
           <Item className={cn(textAlign,className)} variant="muted">
                {!!data.image && (

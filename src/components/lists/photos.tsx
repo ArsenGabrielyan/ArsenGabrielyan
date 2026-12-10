@@ -4,7 +4,7 @@ import { CDN_BASE_URL } from "@/lib/utils"
 import { ImageIcon } from "lucide-react"
 import { Empty, EmptyHeader, EmptyMedia, EmptyTitle, EmptyDescription } from "../ui/empty"
 import Image from "next/image";
-import { useTranslations } from "next-intl"
+import { useTranslation } from "react-i18next"
 
 interface PhotosListProps{
      data: string[],
@@ -12,7 +12,9 @@ interface PhotosListProps{
      onOpenImage: (img: string) => void
 }
 export default function PhotosList({data, photoPaths, onOpenImage}: PhotosListProps){
-     const t = useTranslations("gallery.empty")
+     const {t} = useTranslation("website",{
+          keyPrefix: "gallery.empty"
+     })
      const getCols = (colIndex: number) => data.filter((_,i)=>i % MAX_COLS === colIndex)
      return photoPaths && photoPaths.length>0? (
           <div className="w-full grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-3">

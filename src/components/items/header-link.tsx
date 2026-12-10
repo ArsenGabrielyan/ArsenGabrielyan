@@ -1,8 +1,8 @@
 "use client"
 import { cn } from "@/lib/utils";
-import { Link } from "@/i18n/navigation"
-import { useTranslations } from "next-intl";
+import Link from "next/link";
 import { LINKS } from "@/lib/constants";
+import { useTranslation } from "react-i18next";
 
 interface HeaderLinkProps{
      link: typeof LINKS[number],
@@ -10,7 +10,9 @@ interface HeaderLinkProps{
      setIsOpen: (open: boolean) => void
 }
 export default function HeaderLink({link, isSticky, setIsOpen}: HeaderLinkProps){
-     const t = useTranslations("index.header-links")
+     const {t} = useTranslation(undefined,{
+          keyPrefix: "header-links"
+     })
      return (
           <li className="relative">
                <Link

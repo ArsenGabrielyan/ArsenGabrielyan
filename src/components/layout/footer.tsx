@@ -1,13 +1,13 @@
 "use client"
-import { Link } from "@/i18n/navigation";
+import Link from "next/link";
 import { Button } from "../ui/button";
 import { ButtonGroup } from "../ui/button-group";
 import { SiGithub, SiInstagram, SiYoutube } from "react-icons/si";
-import { useTranslations } from "next-intl";
+import { useTranslation } from "react-i18next";
 
 export default function SiteFooter(){
      const year = new Date().getFullYear();
-     const t = useTranslations("index")
+     const {t} = useTranslation()
      return (
           <footer className="py-3 px-5 flex justify-between items-center gap-2 flex-col md:flex-row border-t">
                <p className="text-center md:text-left text-base">&copy; {year} | {t("all-rights-reserved")}</p>

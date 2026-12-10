@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { DropdownMenu, DropdownMenuTrigger, DropdownMenuContent, DropdownMenuItem } from "@/components/ui/dropdown-menu";
 import { Item, ItemContent, ItemMedia, ItemTitle } from "@/components/ui/item";
 import { Monitor, Moon, Sun } from "lucide-react";
-import { useTranslations } from "next-intl";
+import { useTranslation } from "react-i18next";
 import { useTheme } from "next-themes";
 import { useState, useEffect } from "react";
 
@@ -13,7 +13,9 @@ interface ThemeSwitcherProps{
 export default function ThemeSwitcher({isSticky}: ThemeSwitcherProps){
      const { theme, setTheme, resolvedTheme } = useTheme()
      const [mounted, setMounted] = useState(false)
-     const t = useTranslations("index.theme")
+     const {t} = useTranslation(undefined,{
+          keyPrefix: "theme"
+     })
 
      useEffect(() => {
           const id = requestAnimationFrame(() => setMounted(true))

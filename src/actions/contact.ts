@@ -1,13 +1,13 @@
 "use server"
 import { ContactType } from "@/components/sections/contact";
-import { getTranslations } from "next-intl/server";
+import { getServerTranslation } from "@/i18n/server";
 import { ZodSafeParseResult } from "zod";
 
 export async function sendMessage(validatedFields: ZodSafeParseResult<ContactType>): Promise<{
      success?: string,
      error?: string
 }>{
-     const t = await getTranslations("contact.messages")
+     const {t} = await getServerTranslation("contact","messages")
      if(!validatedFields.success) return { error: t("invalid-fields") }
      const res = await fetch("https://formspree.io/f/mzbykjpj", {
           method: "POST",

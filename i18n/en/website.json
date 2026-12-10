@@ -36,26 +36,6 @@
     "sub-title": "Frontend Developer",
     "title": "Arsen <blue>G.</blue>"
   },
-  "index": {
-    "all-rights-reserved": "All Rights Reserved",
-    "description": "Personal website of Arsen G.",
-    "header-links": {
-      "about": "About",
-      "contact": "Contact",
-      "gallery": "Gallery",
-      "home": "Home",
-      "portfolio": "Portfolio",
-      "services": "Services"
-    },
-    "lang-switcher-label": "Change Language",
-    "menu": "Menu",
-    "theme": {
-      "dark": "Dark theme",
-      "default": "Default theme",
-      "light": "Light theme"
-    },
-    "title": "Arsen G."
-  },
   "services": {
     "desc": "I mainly do the following things:",
     "hobbies": {

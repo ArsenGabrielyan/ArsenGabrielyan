@@ -1,14 +1,16 @@
 "use client"
 import { Button } from "@/components/ui/button";
-import { useTranslations } from "next-intl";
-import { Link } from "@/i18n/navigation"
+import { useTranslation } from "react-i18next";
+import Link from "next/link";
 import { IAchievement } from "@/lib/types";
 
 interface AchievementProps{
      data: IAchievement
 }
 export default function Achievement({data}: AchievementProps){
-     const t = useTranslations("achievements.suffix")
+     const {t} = useTranslation("website",{
+          keyPrefix: "achievements.suffix"
+     })
      return (
           <div className="space-y-0.5">
                <h2 className="text-4xl">{data.count}+</h2>

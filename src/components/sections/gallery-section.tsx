@@ -7,11 +7,11 @@ import { Collapsible, CollapsibleContent, CollapsibleTrigger } from "../ui/colla
 import { cn, formatAlbumName } from "@/lib/utils";
 import { CDN_BASE_URL } from "@/lib/utils";
 import { PaginationWithLinks } from "../ui/pagination-with-links";
-import { Link } from "@/i18n/navigation";
+import Link from "next/link";
 import { SiInstagram } from "react-icons/si";
 import Lightbox from "../lightbox";
-import { useTranslations } from "next-intl";
 import PhotosList from "../lists/photos";
+import { Trans, useTranslation } from "react-i18next";
 
 interface GallerySectionProps{
      photoPaths: string[],
@@ -28,7 +28,9 @@ export default function GallerySection({photoPaths, albums, pageSize, pageNum}: 
           selectedImage: "",
           isOpen: false
      })
-     const t = useTranslations("gallery")
+     const {t} = useTranslation("website",{
+          keyPrefix: "gallery"
+     })
      const changeLightboxState = (overrides: Partial<typeof lightboxState>) =>
           setLightboxState(prev=>({...prev,...overrides}))
 
@@ -53,6 +55,20 @@ export default function GallerySection({photoPaths, albums, pageSize, pageNum}: 
      })
      return (
           <>
+          <section id="home" className="text-white w-full min-h-screen md:min-h-[64vh] bg-[url('/bg.png')] bg-cover bg-center bg-fixed relative">
+               <div className="absolute top-0 left-0 w-full h-full flex justify-center items-center flex-col text-center bg-linear-to-t from-black/55 to-[#002a4f4d] space-y-0.5 xs:space-y-0.5 sm:space-y-1 md:space-y-2">
+                    <h1 className="text-3xl sm:text-4xl md:text-5xl">
+                         <Trans
+                              ns="website"
+                              i18nKey="gallery.title.formatted"
+                              components={{
+                                   blue: <span className="text-[#25ccff]"/>
+                              }}
+                         />
+                    </h1>
+                    <p className="lg:text-lg">{t("desc")}</p>
+               </div>
+          </section>
           <section className="bg-background p-8 min-h-screen grid grid-cols-1 lg:grid-cols-(--gallery-grid) gap-5 relative" id="photos">
                <div className={cn(
                     "overflow-x-hidden overflow-y-auto w-full fixed z-20 lg:z-0 top-0 lg:top-20 h-full lg:h-[90vh] lg:sticky bg-card/98 lg:bg-transparent p-4 lg:p-0 flex flex-col items-start justify-start gap-3 transition-all",

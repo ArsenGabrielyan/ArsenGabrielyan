@@ -19,7 +19,7 @@ import {
 } from './select';
 import { useSearchParams } from 'next/navigation';
 import { cn } from '@/lib/utils';
-import { usePathname, useRouter } from "@/i18n/navigation"
+import { usePathname, useRouter } from "next/navigation"
 
 export interface PaginationWithLinksProps {
   pageSizeSelectOptions?: {

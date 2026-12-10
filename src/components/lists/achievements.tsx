@@ -3,10 +3,12 @@ import { ACHIEVEMENTS } from "@/lib/constants";
 import Achievement from "../items/achievement";
 import { Empty, EmptyDescription, EmptyHeader, EmptyMedia, EmptyTitle } from "../ui/empty";
 import { Trophy } from "lucide-react";
-import { useTranslations } from "next-intl";
+import { useTranslation } from "react-i18next";
 
 export default function AchievementsList(){
-     const t = useTranslations("achievements.empty")
+     const {t} = useTranslation("website",{
+          keyPrefix: "achievements.empty"
+     })
      return ACHIEVEMENTS.length===0 ? (
           <Empty>
                <EmptyHeader>
